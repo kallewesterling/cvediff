@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# CSV exports written by the `e` key
+cvediff-*.csv
+.DS_Store
